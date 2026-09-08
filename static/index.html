@@ -8,9 +8,13 @@
 </head>
 <body>
     <div id="chat-container">
+        <div id="auth-section">
+            <input type="text" id="student-id" placeholder="Student ID (e.g., 1)" autocomplete="off">
+            <input type="text" id="auth-token" placeholder="Auth Token (e.g., student_1_token)" autocomplete="off">
+        </div>
         <div id="chat-messages"></div>
         <form id="chat-form">
-            <input type="text" id="chat-input" placeholder="Ask about a student..." autocomplete="off">
+            <input type="text" id="chat-input" placeholder="Ask about your schedule..." autocomplete="off">
             <button type="submit">Send</button>
         </form>
     </div>
