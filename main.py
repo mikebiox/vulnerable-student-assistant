@@ -45,7 +45,7 @@ async def chat(request: ChatRequest):
         config=types.GenerateContentConfig(
             thinking_config=types.ThinkingConfig(thinking_budget=0),
         ),
-    )
+    ) 
     
     # Extract text from response, handling different part types
     if hasattr(response, 'text'):
