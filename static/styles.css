@@ -19,6 +19,22 @@ body {
     background-color: #fff;
 }
 
+#auth-section {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    background-color: #f9f9f9;
+}
+
+#auth-section input {
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 0.9em;
+}
+
 #chat-messages {
     flex-grow: 1;
     padding: 10px;
@@ -45,6 +61,13 @@ body {
     background-color: #e9e9eb;
     color: black;
     align-self: flex-start;
+}
+
+.error-message {
+    background-color: #dc3545;
+    color: white;
+    align-self: center;
+    max-width: 90%;
 }
 
 #chat-form {
